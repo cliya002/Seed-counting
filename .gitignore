@@ -1,0 +1,4 @@
+# Example photos stay on this computer
+*.jpg
+*.jpeg
+*.png
